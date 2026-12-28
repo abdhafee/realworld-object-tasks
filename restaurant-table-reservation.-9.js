@@ -31,6 +31,7 @@ for (let key in tables) {
         console.log("");
 
         found = true;
+        break;
     }
 }
 
